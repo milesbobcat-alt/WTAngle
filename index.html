@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WTAngle</title>
+    <link rel="icon" type="image/x-icon" src="Angle Icon.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #9fadec 0%, #8d8694 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            color: white;
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .subtitle {
+            color: rgb(0, 0, 0);
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .search-container {
+            position: relative;
+            margin: 0 auto 30px;
+            max-width: 520px;
+            width: 100%;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 18px 60px 18px 24px;
+            font-size: 18px;
+            border: none;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.95);
+            color: #1f2937;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+            outline: none;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+
+        .search-box::placeholder {
+            color: #64748b;
+        }
+
+        .search-box:focus {
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .search-box:-webkit-autofill,
+        .search-box:-webkit-autofill:hover,
+        .search-box:-webkit-autofill:focus {
+            -webkit-box-shadow: 0 0 0px 1000px rgba(255, 255, 255, 0.95) inset;
+            -webkit-text-fill-color: #1f2937;
+            transition: background-color 5000s ease-in-out 0s;
+        }
+
+        .search-btn {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #667eea;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 50%;
+            cursor: pointer;
+            color: white;
+            font-size: 20px;
+            transition: background 0.3s ease, transform 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .search-btn:hover {
+            background: #764ba2;
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .search-btn:active {
+            transform: translateY(-50%) scale(0.95);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 40px;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+            font-size: 14px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .button {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+            font-size: 14px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+          .button:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .results {
+            margin: 0 auto;
+            max-width: 520px;
+            width: 100%;
+            text-align: left;
+        }
+
+        .result-list {
+            list-style: none;
+            margin-top: 12px;
+            display: grid;
+            gap: 8px;
+        }
+
+        .result-item {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 12px 14px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+        }
+
+        .result-item a {
+            color: #3c3c5c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .result-item a:hover {
+            color: #667eea;
+        }
+
+        .result-empty {
+            margin-top: 12px;
+            color: white;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        .loading-state {
+            margin-top: 12px;
+            padding: 12px 14px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.95);
+            color: #3c3c5c;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .unit-details {
+            margin-top: 12px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            padding: 14px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+            color: #3c3c5c;
+        }
+
+        .unit-details h3 {
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .unit-details p {
+            margin: 4px 0;
+        }
+
+        .indicator-panel {
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            padding: 10px;
+            border-radius: 10px;
+            background: rgba(102, 126, 234, 0.08);
+        }
+
+        .indicator-label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #3c3c5c;
+        }
+
+        .angle-indicator-wrapper {
+          width: 180px;
+          max-width: 100%;
+          height: auto;
+          position: relative;
+          display: inline-block;
+        }
+
+        .hull-container {
+          width: 100%;
+          height: auto;
+          overflow: visible;
+        }
+
+        .angle-hull {
+          width: 100%;
+          height: auto;
+          display: block;
+          transform-origin: center center;
+          transition: transform 0.3s ease;
+        }
+
+        .turret-container {
+          position: absolute;
+          width: 70%;
+          height: 70%;
+          left: 50%;
+          top: 6%;
+          transform: translateX(-50%);
+          overflow: hidden;
+          pointer-events: none;
+        }
+
+        .angle-turret {
+          position: absolute;
+          left: 0;
+          top: -6%;
+          width: 100%;
+          height: auto;
+          display: block;
+          transform-origin: center center;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="Angle Logo.png" alt="The WTAngle logo" width="624" height="256">
+        <p class="subtitle">Search for a ground vehicle</p>
+        
+        <div class="search-container">
+            <input id="searchInput" type="text" class="search-box" placeholder="Search for a vehicle...">
+            <button id="searchBtn" class="search-btn" type="button" aria-label="Search">🔍</button>
+        </div>
+
+        <div id="results" class="results" aria-live="polite"></div>
+
+        <div class="features">
+            <button id="randomButton" class="button" type="button" aria-label="Random Vehicle">Random Vehicle</button>
+            <button id="feedbackButton" class="button" type="button" aria-label="Leave Feedback">Leave Feedback</button>
+            <button id="faqButton" class="button" type="button" aria-label="FAQs">FAQs</button>
+            <button id="communityButton" class="button" type="button" aria-label="Community">Join the Community</button>
+            <button id="manualButton" class="button" type="button" aria-label="Manual armor entry">Manual Armor Entry</button>
+        </div>
+    </div>
+<div id="faqPopupModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5);">
+  <!-- Popup Content Box -->
+  <div style="background: white; width: 600px; margin: 15% auto; padding: 20px; border-radius: 5px; text-align: center;">
+    <h2>Frequently Asked Questions</h2>
+    <p>Q: How do I use this website?</p>
+    <p>A: Just type the name of the vehicle you're looking for in the search box. Note that the database of vehicle names is taken from the game's files, which may differ from their in-game names.</p>
+    <p> After searching for a vehicle, you will see its armor values as well as the optimal position to angle the vehicle so that its armor is most effective.</p>
+    <br><br>
+    <p>Q: What about armor that's already angled?</p>
+    <p>A: Unfortunately, since the War Thunder wiki has no data on angled armor, it is not taken into account when calculating. Currently, the only way to account for this is using the manual method. </p>
+    <button id="closeBtn">Close</button>
+  </div>
+</div>
+
+ <script>
+  const searchInput = document.getElementById('searchInput');
+  const searchBtn = document.getElementById('searchBtn');
+  const randomButton = document.getElementById('randomButton');
+  const feedbackButton = document.getElementById('feedbackButton');
+  const faqButton = document.getElementById('faqButton');
+  const closeFaqButton = document.getElementById('closeBtn');
+  const manualButton = document.getElementById('manualButton');
+  const communityButton = document.getElementById('communityButton');
+  const resultsContainer = document.getElementById('results');
+  let frontArmor;
+  let sideArmor;
+  let unitEntries = [];
+  let armorLookup = new Map();
+  let armorLookupPromise = null;
+
+  function angleTank(front, side) {
+    const angle = Math.atan(side / front);
+    const angleDeg = angle * 180 / Math.PI;
+
+    const effFront = front / Math.cos(angle);
+    const effSide = side / Math.sin(angle);
+
+    return {
+      angleDeg,
+      effectiveFront: effFront,
+      effectiveSide: effSide
+    };
+  }
+
+  function parseArmorLookup(text) {
+    const lookup = new Map();
+    const entries = [];
+    const lines = text.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+    const pattern = /^(.*?)\s*:\s*(\S+)\s+(\S+)\s+(\S+)\s*\((https?:\/\/[^)]+)\)/;
+
+    lines.forEach((line) => {
+      const match = line.match(pattern);
+      if (!match) {
+        return;
+      }
+
+      const [, rawName, front, side, rear, url] = match;
+      const normalizedUrl = url.trim();
+      const vehicleName = rawName.trim();
+      lookup.set(normalizedUrl, {
+        name: vehicleName,
+        armor: { front, side, rear }
+      });
+      entries.push({
+        url: normalizedUrl,
+        label: vehicleName
+      });
+    });
+
+    return { lookup, entries };
+  }
+
+  function loadArmorLookup() {
+    if (armorLookupPromise) {
+      return armorLookupPromise;
+    }
+
+    armorLookupPromise = fetch('./ground_units_with_armor.txt')
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error('Could not load armor data');
+        }
+        return response.text();
+      })
+      .then((text) => {
+        const parsed = parseArmorLookup(text);
+        armorLookup = parsed.lookup;
+        unitEntries = parsed.entries;
+        return armorLookup;
+      });
+
+    return armorLookupPromise;
+  }
+
+  function showUnitDetails(unitUrl) {
+    resultsContainer.innerHTML = '';
+    const loadingMessage = document.createElement('div');
+    loadingMessage.className = 'loading-state';
+    loadingMessage.textContent = 'Loading armor values for this vehicle...';
+    resultsContainer.appendChild(loadingMessage);
+
+    loadArmorLookup()
+      .then((lookup) => {
+        const entry = lookup.get(unitUrl);
+        resultsContainer.innerHTML = '';
+
+        if (!entry) {
+          resultsContainer.innerHTML = '<div class="result-empty">Unable to load armor values for this vehicle.</div>';
+          return;
+        }
+
+        const details = document.createElement('div');
+        details.className = 'unit-details';
+        const front = entry.armor?.front && entry.armor.front !== '/' ? entry.armor.front : 'nope1';
+        const side = entry.armor?.side && entry.armor.side !== '/' ? entry.armor.side : 'nope2';
+        const rear = entry.armor?.rear && entry.armor.rear !== '/' ? entry.armor.rear : 'nope3';
+        frontArmor = Number(front);
+        sideArmor = Number(side);
+
+        details.innerHTML = `
+          <h3>${entry.name || 'Vehicle'}</h3>
+          <p><strong>Front:</strong> ${front} mm</p>
+          <p><strong>Side:</strong> ${side} mm</p>
+          <p><strong>Rear:</strong> ${rear} mm</p>
+        `;
+        resultsContainer.appendChild(details);
+
+        if (!isNaN(frontArmor) && !isNaN(sideArmor) && frontArmor > 0 && sideArmor > 0) {
+          const angleData = angleTank(frontArmor, sideArmor);
+          const angleDiv = document.createElement('div');
+          angleDiv.className = 'unit-details';
+
+          const title = document.createElement('h3');
+          title.textContent = 'Optimal Angling (not accounting for angled armor)';
+          angleDiv.appendChild(title);
+
+          const best = document.createElement('p');
+          best.innerHTML = `<strong>Best Angle:</strong> ${angleData.angleDeg.toFixed(2)}°`;
+          angleDiv.appendChild(best);
+
+          const effFrontP = document.createElement('p');
+          effFrontP.innerHTML = `<strong>Effective Front Armor:</strong> ${angleData.effectiveFront.toFixed(1)} mm`;
+          angleDiv.appendChild(effFrontP);
+
+          const effSideP = document.createElement('p');
+          effSideP.innerHTML = `<strong>Effective Side Armor:</strong> ${angleData.effectiveSide.toFixed(1)} mm`;
+          angleDiv.appendChild(effSideP);
+
+          const indicatorPanel = document.createElement('div');
+          indicatorPanel.className = 'indicator-panel';
+
+          const label = document.createElement('div');
+          label.className = 'indicator-label';
+          label.textContent = 'Enemy here';
+          indicatorPanel.appendChild(label);
+
+          const wrapper = document.createElement('div');
+          wrapper.className = 'angle-indicator-wrapper';
+          wrapper.setAttribute('aria-hidden', 'true');
+
+          const hullContainer = document.createElement('div');
+          hullContainer.className = 'hull-container';
+          const hullImg = document.createElement('img');
+          hullImg.className = 'angle-hull';
+          hullImg.alt = 'Hull';
+          hullImg.onload = function() {};
+          hullImg.onerror = function() { if (!hullImg._triedFallback) { hullImg._triedFallback = true; hullImg.src = 'Angle Indicator.png'; } };
+          hullImg.src = 'Angle Hull.png';
+          hullImg.style.transform = `rotate(${angleData.angleDeg}deg)`;
+          hullContainer.appendChild(hullImg);
+          wrapper.appendChild(hullContainer);
+
+          const turretContainer = document.createElement('div');
+          turretContainer.className = 'turret-container';
+          const turretImg = document.createElement('img');
+          turretImg.className = 'angle-turret';
+          turretImg.alt = 'Turret';
+          turretImg.onerror = function() { if (!turretImg._triedFallback) { turretImg._triedFallback = true; turretImg.src = 'Angle Indicator.png'; } };
+          turretImg.src = 'Angle Turret.png';
+          turretContainer.appendChild(turretImg);
+          wrapper.appendChild(turretContainer);
+
+          indicatorPanel.appendChild(wrapper);
+          angleDiv.appendChild(indicatorPanel);
+          resultsContainer.appendChild(angleDiv);
+        } else {
+          const angleDiv = document.createElement('div');
+          angleDiv.className = 'unit-details';
+          angleDiv.innerHTML = `
+            <h3>Optimal Angling (not accounting for angled armor)</h3>
+            <p>Not enough armor data to calculate angle.</p>
+          `;
+          resultsContainer.appendChild(angleDiv);
+        }
+      })
+      .catch((err) => {
+        console.error('Armor lookup error:', err);
+        resultsContainer.innerHTML = `<div class="result-empty">Unable to load armor values right now. (${err.message})</div>`;
+      });
+  }
+    faqButton.addEventListener('click', () => {
+    const faqPopup = document.getElementById('faqPopupModal');
+    faqPopup.style.display = 'block';
+  });
+
+  closeFaqButton.addEventListener('click', () => {
+    const faqPopup = document.getElementById('faqPopupModal');
+    faqPopup.style.display = 'none';
+  });
+  feedbackButton.addEventListener('click', () => {
+    window.open('https://docs.google.com/forms/d/e/1FAIpQLSd5o7cRbIgxbn3pZuIsHu9CbYl9fTYzw1rGeh4XzfqmljCd3w/viewform?usp=header', '_blank');
+  });
+  communityButton.addEventListener('click', () => {
+    window.open('https://discord.gg/xf5Kz8vPPm', '_blank');
+  });
+  randomButton.addEventListener('click', pickRandomVehicle);
+
+  manualButton.addEventListener('click', () => {
+    window.location.href = 'index_manual.html';
+  });
+
+  function normalize(value) {
+    return value.toLowerCase().replace(/[_\s-]+/g, ' ').trim();
+  }
+
+  function formatLabel(url) {
+    const match = url.match(/\/unit\/([^/]+)$/);
+    return match ? match[1].replace(/_/g, ' ') : url;
+  }
+
+  function pickRandomVehicle() {
+    if (!unitEntries.length) {
+      return;
+    }
+
+    const randomEntry = unitEntries[Math.floor(Math.random() * unitEntries.length)];
+    searchInput.value = randomEntry.label;
+    showUnitDetails(randomEntry.url);
+  }
+
+  function renderResults(query) {
+    const searchTerm = normalize(query);
+    if (!searchTerm) {
+      resultsContainer.innerHTML = '';
+      return;
+    }
+
+
+
+
+    const matches = unitEntries
+      .filter((entry) => normalize(entry.label).includes(searchTerm) || normalize(entry.url).includes(searchTerm))
+      .slice(0, 20);
+
+    resultsContainer.innerHTML = '';
+
+    if (!matches.length) {
+      resultsContainer.innerHTML = '<div class="result-empty">No matching vehicles found.</div>';
+      return;
+    }
+
+    const list = document.createElement('ul');
+    list.className = 'result-list';
+
+    matches.forEach((entry) => {
+      const item = document.createElement('li');
+      item.className = 'result-item';
+
+      const link = document.createElement('button');
+      link.type = 'button';
+      link.style.border = 'none';
+      link.style.background = 'transparent';
+      link.style.padding = '0';
+      link.style.cursor = 'pointer';
+      link.style.font = 'inherit';
+      link.style.color = '#3c3c5c';
+      link.style.textAlign = 'left';
+      link.textContent = entry.label;
+      link.addEventListener('click', () => showUnitDetails(entry.url));
+
+      item.appendChild(link);
+      list.appendChild(item);
+    });
+
+    resultsContainer.appendChild(list);
+  }
+
+  loadArmorLookup()
+    .then(() => {
+      renderResults('');
+    })
+    .catch((err) => {
+      console.error('Error loading vehicle data:', err);
+      resultsContainer.innerHTML = '<div class="result-empty">Unable to load vehicle list right now.</div>';
+    });
+
+  searchInput.addEventListener('input', (event) => renderResults(event.target.value));
+  searchBtn.addEventListener('click', () => renderResults(searchInput.value));
+  searchInput.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      renderResults(searchInput.value);
+      console.log(angleTank(frontArmor, sideArmor)); //need to actually get the armor values
+    }
+  });
+</script>
+
+</body>
+</html>
