@@ -1,0 +1,3672 @@
+https://wiki.warthunder.com/unit/us_m2a4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m2_medium
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_lvt_a_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_halftrack_m13
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m2a2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m3_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m22_locust
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_halftrack_m15
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m8_scott
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m3a1_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_halftrack_m3_75mm_gmc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m2a4_1st_armor_div
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_lvt_a_1_trb
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_lvt_a_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m8_greyhound
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m3a1_stuart_usmc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m5a1_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m3_lee
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m7
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_halftrack_m16
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a3_105_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a1_1942_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a2_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t77e1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m5a1_stuart_canadian_5st_arm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_lvt_4_zis_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_mk1_grant
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m5a1_stuart_td
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_lvt_a1_m24
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m8a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a5_ram_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t18_e2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4_sherman_promo
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m24_chaffee
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a1_76w_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m6a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t1e1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m19
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m42_duster
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m55
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m18_hellcat
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a2_76w_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a3e8_76w_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a3e2_sherman_jumbo
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m36
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m36b2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t1e1_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m24_chaffee_tl
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4_sherman_calliope
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t14
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t55e1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a3e2_sherman_jumbo_cobra_king
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t86
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a3e8_76w_sherman_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m18_hellcat_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_skink_aa_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m18_hellcat_black_cat
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m41_walker_bulldog
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4_t26
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t25
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a3e2_76w_sherman_jumbo
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_skink_aa
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m109a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t92
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m26_pershing
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t26e5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t26e4_superpershing
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m56_scorpion
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m50_ontos
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m46_patton
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t34
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m18_super_hellcat
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t28
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t20
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m551_76
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m26_t99
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t30
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m26e1_pershing
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m6a2e1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m46_patton_73_armor_bat
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t29
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m551
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m47_patton_ii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m48a1_patton_iii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t32
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t32e1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m163_vulcan
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t95
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m60
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m103
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m728
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t114
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t54e2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_magach_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t54e1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t58
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_xm_800t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m60a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m60a1_rise_passive_era
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_t95e1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_xm246
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m60a2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_stingray
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m60a3_tts
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_xm_803
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_mbt_70
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m247
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_mim_72_chaparral
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m3_bradley
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1296_dragoon
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m901_itv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_efv_p1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m60a1_rise_mod
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_merkava_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_xm1_chrysler
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_merkava_mk_2b_late
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_xm1_gm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_xm_8
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1128_mgs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m60_120s
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_lav_ad
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m3a3_bradley
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m10_booker_late
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a1_hc_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a1_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1_ip_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_xm_975_roland
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_hstv_l
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a2_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1128_wolfpack
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_ccvl
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1_abrams_kvt
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m60a3_slep
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a1_abrams_yt_cup_2019
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_losat_ccv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a1_aim_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_ags_teledyne
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a1_hc_usmc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_merkava_mk_3d
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a1_hc_usmc_sm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_rdf_lt
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a2_sep_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a2_sep2_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_adats_bradley
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a2_sep2_abrams_trophy
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_sl_amraam_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_sl_amraam_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m1a2_sep3_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_nasams_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_nasams_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_garford_putilov
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_beutepanzer_mk_iv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_a7v
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_i_ausf_a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_38t_gepard
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sturmpanzer_ii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_221_s_pz_b_41
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_35t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_e
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iv_ausf_c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_222
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerjager_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_251_9
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_38t_ausf_a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_f
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_ii_ausf_c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_ii_ausf_f
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_6_2_flak36
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_38t_marder_iii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_stug_iii_ausf_a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_38t_ausf_f
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_38t_na
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_j_l42
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iv_ausf_e
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iv_ausf_f
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_ii_ausf_c_td
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_251_10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_ii_ausf_c_dak
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_234_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_nbfz_vi
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_234_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_38t_aufklarungspanzer
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_amd_35_kwk
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_amd_35_kwk39
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_j
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iv_ausf_f2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iv_ausf_g
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_251_21
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_38t_marder_iii_ausf_h
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_stuh_iii_ausf_g
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_stug_iii_ausf_f
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_234_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_l
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iv_ausf_h
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iv_ausf_j
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_hummel
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzsfl_iva_dickermax
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzsflk40_sturer_emil
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_m44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_m55
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerwerfer_42
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_ii_ausf_h
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_j_td
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_251_22
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_iii_ausf_n
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_234_2_td
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_234_2_mod
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_9_flak37
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_h1_tiger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_vk_3002m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_iv_ostwind
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_iv_wirbelwind
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_stug_iii_ausf_g
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerjager_nashorn
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_waffentrager_krupp_steyr
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_e_tiger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_v_ausf_d_panther
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_iv_ostwind_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_jgdpz_iv_l48
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_jgdpz_38t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pz_iv_l70
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_kv_2_754r
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/us_m4a2_1944_germ
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerbefelhswagen_iv_ausf_j
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_kv_1b_finland
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_infanterie_kampfpanzer_churchill
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sdkfz_234_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_t_34_747
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_tiger_p
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sturmpanzer_iv_brummbar
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_vsw_flak_41
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pz_iv_l70_a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_h1_tiger_east
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_h1_tiger_west
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_iv_ostwind_2_net
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_kv_1_kwk_40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_h1_tiger_animal_version
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_m109g
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_b_tiger_iip
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_v_ausf_a_panther
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_v_ausf_g_panther
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_v_ausf_f_panther
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_zerstorer_45
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerjager_panther
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_kanonenjagdpanzer
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_le_kpz_m41
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_b_tiger_iih
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_iv_kugelblitz
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerjager_tiger_p_ferdinand
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerjager_tiger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerbefelhswagen_vi_p
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_v_ersatz_m10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sturmmorser_sturmtiger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpanzer_v_coelian
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerbefelhswagen_jagdpanther
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_spz_12_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panzerjager_tiger_p_elefant
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_b_tiger_iih_sla
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_panther_ii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_vi_ausf_b_tiger_iih_kwk46
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_ru251
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_marder_1a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_bmp_1_ddr
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_mkpz_m48a2c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_i
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_wiesel_1_mk20
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzh_2000
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_marder_1a3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_marder_df_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sppz2_luchs_a2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_spz_oerlikon_raketenautomat
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_raketenjagdpanzer_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_mkpz_m47
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_e_100
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_marder_clovis
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_pzkpfw_maus
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_erprobungstrager_3_achs_turm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_thyssen_henschel_tam
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_sk105_a2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_mkpz_m48a2ga2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_i_a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_1a5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpz_i_gepard
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_raketenjagdpanzer_2_hot
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_begleitpanzer_57
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_kpz_70
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_mkpz_super_m48
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_wiesel_2_adwc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flakpz_1a2_gepard
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_jaguar_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_kpz_t72m1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_thyssen_henschel_tam_2ip
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_vt_1_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_a1a1_120
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_th_800_bismark
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_c2_mexas
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_th_400
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_radpanzer_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_thyssen_henschel_tam_2c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2k
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flarakpz_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_9a33bm3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_wiesel_1_tow
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_schutzenpanzer_puma
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_schutzenpanzer_puma_vjtf
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_9a35_m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_boxer_swatrinf
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_boxer_3105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2av
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_vilkas
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2_pt14
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a4m_can
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a4_pzbtl_123
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a4m_can_sm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_schutzenpanzer_puma_vjtf_mod
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_embt
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a6
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_flarakrad
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a5_pso
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_iris_slm_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_iris_slm_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a7v
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2pl
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/germ_leopard_2a5_yt_cup_2019
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bt_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_26_1940
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_26_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_garford_putilov
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_gaz_4m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bt_7_1937
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_28_1938
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_60_1941
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_5_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_gaz_dshk
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bt_7_m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_28
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_70_1942
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_76m_1943
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_26_1940_1st_gvtbr
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_26e
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bt_7_1937_td
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_rbt_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_35
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_ba_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_57
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bm_8_24
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_pzkpfw_iii_ausf_j_l42
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_50
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_28e
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zis_30
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_57b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_gaz_mm_72k
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_1941_l_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_1941
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_1_l_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_2_1939
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_122
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_btr_152a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zis_43
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_1942
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34e_stz
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_1s
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zsu_29k
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zis_12_94km_1945
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zsu_37
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zut_37
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_76m_5st_kav_corps
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_126sp
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_76d
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_1940_l_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_m3c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bt_7a_f32
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bm_13n
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_smk
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_8
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_1941_cast_turret
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_a_12_mk_2_matilda_2a_f96
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34e
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_valentine_mk_9
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_85a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_1941_57
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_1_zis_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_85
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_asu_57
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_152
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_85_1943
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_isu_152
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_btr_152d
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_85_d_5t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_85_zis_53
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_pt_76b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_85m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_isu_122
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_isu_122s
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bm_31_12
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_2_1940
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_57_1943
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_7_u13
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_1_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_85_zis_53_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_sdkfz_251_21_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_1e
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_m4a2_76w_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_100y
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_type_65_aa
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_2_zis_6
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_85_zis_53_v80
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_85_stp_s53
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_2_1943
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_asu_85
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_100_1945
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_btr_zd
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_2_1944
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_2_1944_321
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_100p
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_2s1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_2s3m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_m53_59
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_122
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_kv_220
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_85e
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_pzkpfw_v
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_122p
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_44_po
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_44_122
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_2_1944_revenge
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_34_100
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_248
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_44_kit_4rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_2m_kit_4rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_m53_59_kit_4rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_type_62
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_44_100
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_btr_80a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_su_122_54
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_268
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zsu_57_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_54_1947
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_54_1949
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_54_1951
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_4m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmp_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_906
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_2s19_m1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zsu_23_4m2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_416
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zsu_37_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_6
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_2s19_m2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_120
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_10a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_to_55
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_pt_76_57
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_55a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_62
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_10m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmp_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_685
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_it_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_9p149
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zsu_23_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_55_amd_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_62m1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_435
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmp_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_2s25
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_btr_82at
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zsu_23_4m4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_72a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_64a_1971
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmd_4m2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_775
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_9p157
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_140
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_is_7
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_55_am
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_279
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmd_4m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmd_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_72b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_72b_1989
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_64_b_1984
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_2s25m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmpt
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_9a33bm3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_9a35_m2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_90a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80u
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_zprk_2s6
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_72b3_2011
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_tor_m1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_2s38
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmp_2m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_72av_turms
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_object_292
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_bmpt_72
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_72m2_moderna
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80ud
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_72b3_arena
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80ue1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80u_yt_cup_2019
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80ue1_sm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80um2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80uk
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_72b3_arena_m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_80bvm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_pantsyr_s1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_90m_2020
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_buk_m3_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_buk_m3_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_t_90m_arena_m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/ussr_pantsyr_sm_sv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_13_mk1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_m3_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a17_mk_1_tetrarch
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_vickers_mk_6_aa_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_mark_v
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_13_mk2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_m3a1_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_daimler_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_t17e2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_sarc_mk4_a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_13_mk1_3rd_rtr
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_13_mk2_1939
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a1e1_independent
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_alecto_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_crusader_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_crusader_mk_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_valentine_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_valentine_mk_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_valentine_mk_9
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_sp_17_pdr_valentine
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_crusader_aa_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_marmon_herrington_mk_6_2pdr
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_cruiser_ram_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_12_mk_2_matilda_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_3_inch_gun_carrier
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_armored_car_mk_2_aa
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a25_mk_8
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a27m_cromwell_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_sherman_ii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_22_mk_1_churchill_1941
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_17_pdr_m10_achilles
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_marmon_herrington_mk_6_6pdr
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_crusader_mk_2_the_saint
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_mk1_grant
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_armored_car_aec_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_matilda_hedgehog
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_m4a5_ram_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_churchill_avre
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ac1_sentinel
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a27m_cromwell_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_22b_mk_3_churchill_1942
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_churchill_na75
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_m44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ystervark_spaa
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_crusader_aa_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_concept3_ngac
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_sherman_vc_firefly
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_22f_mk_7_churchill_1944
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a30_sp_avenger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_bosvark
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a30_challenger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_34_comet
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a27m_cromwell_5_rp3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_33_excelsior
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_17_pdr_m10_achilles_norfolk_yeomanry
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_22f_mk_7_churchill_crocodile
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_sherman_vc_firefly_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a30_sp_avenger_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_crusader_aa_mk_2_kit_3rank
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_34_comet_iron_duke
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_sherman_ic_firefly
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_tog_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ac4_thunderbolt
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ram_90mm_aa
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_charioteer_mk_7
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv4005
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_m109a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_skink_aa
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ratel_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ratel_20
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv4004_conway
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv4202
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_g6_spg
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a39_tortoise
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_eland_90_mk_7
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_mk_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_as_90_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_vickers_gbt_155
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_a_43_black_prince
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_mk_3_ss11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_action_x
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv221_caernarvon
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_conqueror_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_vickers_mbt_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv438_swingfire
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_falcon
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv107_scimitar
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv721_fox
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_mk_10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_mk_5_avre_era
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_mk_5_raac
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_chieftain_mk_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_chieftain_mk_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_vickers_mbt_mk_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_olifant_mk_1a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv510_isv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ratel_zt3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_chieftain_marksman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_rooikat_za_35
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_vickers_mk_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_rooikat_76
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_chieftain_mk_10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_chieftain_900
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_olifant_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv102_striker
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_tracked_rapier
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_badger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_vfm_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_rooikat_mttd
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_vijayanta
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_fv107_scimitar_mk2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_khalid
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_centurion_shot_kal_d
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_rooikat_105_td
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_shir_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_mk_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ttd
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_desert_warrior
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_stormer_air_defence
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_9a33bm2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_ajax
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_ii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_2_dorchester
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_2_tes
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_vickers_mk7
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_stormer_hvm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_9a35_m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_arjun_mk1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_1_mk_3_gulf
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_t_90s_bheeshma
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_2_megatron
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_boxer_crv_block2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_2_megatron_sm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_ii_yt_cup_2019
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_m1a1_aim_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_2_lep
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_m1a2_sep3_abrams
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_adats_m113a3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_2_bn
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_challenger_2e
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_sky_sabre_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/uk_sky_sabre_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_95_ha_go
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_89b_i_go_otsu
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_4_ho_ro
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_94
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_98_ke_ni
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_97_chi_ha
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_hiro_sha
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_98_ta_se
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_2_ka_mi
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_2_ho_i
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_2_ho_ni_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_95_ha_go_commander
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_3_ka_chi
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_95_heavy
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_97_kai
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_3_ho_ni_i
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_3_ho_ni_iii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_halftrack_m16
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_1_chi_he
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_navy_120mm_spg
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_95_so_ki
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_97_chi_ha_12cm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_97_kai_td
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_1_chi_he_5th_regiment
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m24_chaffee
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_3_chi_nu
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_5_na_to
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m19
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_4_chi_to
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_4_chi_to_late
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m42_duster
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_3_chi_nu_75cm_type_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m4a3e8_76w_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_5_chi_ri
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m36b2_jgsdf
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_sub_i_ii_20mm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m41_walker_bulldog
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_st_a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_st_a2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_75
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_60_sprg
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_60_atm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_61
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_st_a3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_pzkpfw_vi_ausf_e_tiger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_61_mod
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_5_ho_ri_prototype
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_87_rcv_prot
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m47_patton_ii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_99
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m163_vulcan
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_st_b1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_74_c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_75_mlrs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_5_ho_ri_production
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_74_red_star
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_87_rcv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_89
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_74
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_74_f
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_16_mcv_prot
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_87
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_btr_3e1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_m60a3_tts
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_stingray
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_74_mod_g_kai
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_16_mod
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_icv_ifv_prototype
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_90b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_16
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_93
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_10_prototype
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_harimau
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_81_tansam
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_icv_prototype
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_90b_camo
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_90b_sm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_leopard_2ri
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_tkx_prot
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_81_tansam_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_81_tansam_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_oplot_t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_03_chusam_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/jp_type_03_chusam_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m8_greyhound
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_t_26_1940
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_sdkfz_222_early
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m8_scott
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_97_chi_ha
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_su_76m_1943
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_t_26_no531
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m3a3_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m5a1_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_97_kai
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_gmc_cckw_353_m45_quad
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_lvt_4_zis_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m4a4_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m3a3_stuart_1st_ptg
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m4a4_sherman_1st_ptg
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m24_chaffee
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_t_34_1942
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m4a1_76w_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m42_duster
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m55
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_object_211
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_pt_76
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_t_34_85_d_5t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_58
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_65_aa
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_isu_152
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m36
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_isu_122
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m41_a3_walker_bulldog
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m18_hellcat
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_is_2_1943
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_is_2_1944
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_zsd63_pg87
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_su_100_1945
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_63_i
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_62
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_zsl_92
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_plz_83
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_64
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_plz_45
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_t_34_85_zis_53_no215
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_wz_141
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_is_2_1943_no402
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_zts_63_1980
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_86
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m48a1_patton_iii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_pgz_88
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_plz_05
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_59
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_69
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_wz_305
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m113a1_tow
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_59a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_plz_83_130
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_69_2a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m_41d
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_59d
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_pgz_09
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_cm_25
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ptz_89
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m60a3_tts
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_88b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_88a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_pgz_04a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ptl_02
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_hj_9
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_cm11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_96
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_cm_34
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_object_122tm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_t_62
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_wma_301
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_type_69_2g
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_mbt2000
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_96a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_antelope_tc_1l_ads
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztl_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_99
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_99_w
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_tor_m1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_hq_17
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_zbd_04a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_96a_prot
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_t_80ud_478be
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_qn506
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_al_khalid_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_vt_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_mbt2000_sm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_96b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_vt_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_wz_1001
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_pgz_625_fb10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_vt_4b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_ztz_99a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_fk_2000
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_m1a2t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_hq_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/cn_oplot_t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_ab_41
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_l6
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_as_42_metropolitana
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_l3_cc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_39m_csaba
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m11_39
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m13_40_serie_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m13_40_serie_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_l40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_as_42_47
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m14_41
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_lancia3ro_100
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_l6_leone
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_toldi_ii_a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m13_40_serie_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_ab_43
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m15_42
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_pzkpfw_iii_ausf_n
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_fiat_cm52
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_m41_75_18
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_m41_75_32
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_m42_75_34
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_40m_turan_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m3a3_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_p_40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_m43_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_m43_75_34
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_40_43m_zrinyi_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m14_41_47_40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_41m_turan_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_sahariano
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_p_26_40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m24_chaffee
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m4a4_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m15_42_contraereo
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m55
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_43m_turan_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_breda_501
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_sherman_vii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_m41m_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_stug_iii_ausf_g
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_m43_75_46
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_semovente_m43_105_leoncello
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_44m_zrinyi_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_sherman_75_37
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_breda_52_autocannone
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_pzkpfw_iv_ausf_g
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m18_hellcat
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_sherman_vc_firefly
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_leopard_bofors
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m36b1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_2s1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_fiat_6616_cockerill
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_fiat_6614_106sr
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m26a1_pershing
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_oto_r3_t20_fa
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m109g
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_palmaria
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_pzkpfw_vi_ausf_e_tiger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_fiat_6616_ub
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m26_ariete
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_c13_t90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m47_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_zsu_57_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_pzh_2000
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_btr_80a_hungary
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_oto_r3_106sr
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_of_40_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_leopard_1a2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_zsu_23_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_pzh_2000_hu
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_fiat_6614_firos
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m60a1_ariete
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_aubl_74_60_70m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_vcc_80_hitfist_60
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_of_40_mk_2a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_otobreda_sidam_25
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_m113a1_tow
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_t_72m1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_b1_centauro
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_b1_centauro_romor
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_leopard_1a5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_otobreda_sidam_25_mistral
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_vbc_pt2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_of_40_mtca
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_c13_tua
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_vrcc_centauro
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_centauro_mgs_120
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_c1_ariete_preserie
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_9a33bm3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_9a35_m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_dardo_vcc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_vcc_80_hitfist_30
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_leopard_2a4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_c1_ariete_pso
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_c1_ariete
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_otomatic
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_freccia
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_kf_41
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_centauro_rgo_120
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_freccia_hitfist_ows
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_c1_ariete_certezza
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_centauro_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_ariete_amv_pt1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_samp_t_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_samp_t_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/it_leopard_2a7_hungary
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amc_34
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_hotchkiss_h35
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_fcm_36
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_saint_chamond
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_renault_r39
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_citroen_kegresse_p4t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amr_35_zt3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amd_35
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_hotchkiss_h39
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_renault_d2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_lorraine_37l
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amc_35
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_somua_s35
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_somua_sau40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_hotchkiss_h39_cambronne
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amd_35_sa35
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_char_2c_bis
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amd_35_kwk39
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m3a3_stuart
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_b1_bis
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_char_2c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_cckw_353_bofors
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m4a3_105_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_crusader_mk_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m4a1_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_vtt_dca
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_b1_ter
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_lvt_bofors
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_13_chaffee
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_13_fl_11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m4a4_sherman
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_arl_44_acl1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_13_dca_40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m55
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_panhard_ebr_1951
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m4a4_cn_75_50
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_arl_44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m4a3e2_sherman_jumbo
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_tpk_641_vpc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m36b2_cefeo
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m4a1_sherman_fl_10
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_lorraine_155
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_arl_44_mod
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_elc_bis
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m26_pershing
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_m4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_10p
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_lorraine_100
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_13_75
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30_auf_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_pzkpfw_v_panther_dauphine
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_elc_901
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_13_75_ss11
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_panhard_ebr_1954
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_m46_patton
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_aml_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_13_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_lorraine_40t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_bat_chat_25t
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_50
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_50_foch
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_10m_acra
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_marder_df_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30_1972
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_50_surbaisse
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_somua_sm
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_panhard_ebr_1963
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_marder_clovis
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_50_surblinde
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_50_1950
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_mars_15
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_13_hot
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30_b2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30_b2_brenus
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_32_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_32
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30_dca
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30_acra
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_10rc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_sk105_a2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leopard_1a5be
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_vab_santal
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_vcac_mephisto
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_vbci
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30_super
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_vbci2_mct30
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_vextra_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_msc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_amx_30_roland
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_jaguar_ebrc
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leopard_2a4nl
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_cv_9035_nl
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leopard_2a4nl_les
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leclerc_s1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leclerc_s2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leopard_2a5nl
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_crotale_ng
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leclerc_sxxi
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leopard_2a6nl
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_samp_t_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_samp_t_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_leclerc_azur
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/fr_embt
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m31
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m38
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pvlvv_fm42
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_ikv_72
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_vickers_mk_e_37
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_bt_42
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m40l
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_sav_m43_1944
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_t_28
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m39
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m39_td
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_vickers_mk_e_45
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pbil_m40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m41_s2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_lago_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pbv_301
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_stormpjas_fm43_44
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pvkv_iii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m42_eh
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_tgdgb_m40_lv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_sav_m43_1946
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m41_s1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_t_50_fin
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_ikv_73
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_m24_chaffee_dk
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pvkv_iv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_l_62_anti_ii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pvkv_m43_1946
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_ikv_103
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_t_34_1941
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pzkpfw_iv_ausf_j
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pvkv_ii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_m42_delat_torn
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_lvkv_42
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pvkv_m43_1963
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pt_76b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_a_34_comet
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_sav_fm48
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_kv_1_1942_fin
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_sherman_3_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pbv_501
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_74
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_landsverk_ush_204_gk
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_bkan_1c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_t_34_85_zis_53
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_charioteer_mk_7
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_kungstiger
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_ikv_91
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_81
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_zsu_57_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pvrbv_551
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_t_54_1951
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_landsverk_ush_405
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_101
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_103a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_veak_40
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_81_rb52
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_k9_vidar
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_103_0
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_cv_90105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_104
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_103c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_itpsv_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_udes_33
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_pbv_302_bill
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_t_55m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_ikv_91_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_lvrbv_701
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_t_72m1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_cv_9030_fin
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strf_90b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_leopard_1a5no
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_bmp_2md
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_cv_9035_dk
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strf_90c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_121
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_lvkv_90c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_asrad_r
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strf_9056
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_leopard_2a4_fin
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_cv_90105_tml
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_patria_amv_ctcv_105
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv121b_christian2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_cv_90120
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_122
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_122b_plss
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_crotale_ng
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_cv_90_mk4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_leopard_2a6nl
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_strv_122b_plus
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_eldenhet_98
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_nomads
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_nasams_fcs
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_nasams_launcher
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/sw_t_80u
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_m_51
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_amx_13_75
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_tcm_20
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_m109
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_m48a1_patton_iii
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_aml_90
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_zsu_57_2
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_m109a1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_ss_11_halftrack
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_centurion_mk_5_shot
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_m163_vulcan
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_m_51_w
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_sholef
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_3_idf
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_tiran_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_tiran_4_sh
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_zsu_23_4
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_m113_hvms
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6a
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_5
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_centurion_shot_kal_alef
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6r
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6_rocket
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_centurion_shot_kal_gimel
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_tiran_6
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_machbet
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_m113a1_tow
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_mim_72_chaparral
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6b_gal_batash
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_7c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_1b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_2b_early
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_centurion_shot_kal_d
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_magach_6b_gal
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_2d
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_sabra_mk1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_3b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_3c
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_9a33bm3
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_hunter_afv
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_tor_m1
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_eitan
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_namer_rcws_30
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_namer_tsrikhon
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_3_raam_segol
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_leopard_2a6_hel
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_4b
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_4_lic
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_spyder_aio
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
+https://wiki.warthunder.com/unit/il_merkava_mk_4m
+{'name': '', 'armor': {'front': '', 'side': '', 'rear': ''}}
+
