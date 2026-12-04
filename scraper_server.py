@@ -1,5 +1,9 @@
 # scraper_server.py
 import json
+import math
+import threading
+import time
+from collections import defaultdict, deque
 from urllib.parse import unquote_plus
 from flask import Flask, request, jsonify
 from flask_cors import CORS
@@ -40,6 +44,46 @@ def fetch_unit_data(unit_url): #wraps the HTTP request
 # --- Flask app with CORS ---
 app = Flask(__name__)
 CORS(app)  # adds Access-Control-Allow-Origin: *
+app.config.setdefault("RATE_LIMIT_MAX_REQUESTS", 30)
+app.config.setdefault("RATE_LIMIT_WINDOW_SECONDS", 60)
+
+_request_times = defaultdict(deque)
+_rate_limit_lock = threading.Lock()
+_last_rate_limit_cleanup = 0.0
+
+
+@app.before_request
+def limit_scraper_requests():
+    global _last_rate_limit_cleanup
+    if request.endpoint != "scraper_endpoint":
+        return None
+
+    now = time.monotonic()
+    window = app.config["RATE_LIMIT_WINDOW_SECONDS"]
+    limit = app.config["RATE_LIMIT_MAX_REQUESTS"]
+    client = request.remote_addr or "unknown"
+
+    with _rate_limit_lock:
+        if now - _last_rate_limit_cleanup >= window:
+            for address, timestamps in list(_request_times.items()):
+                while timestamps and now - timestamps[0] >= window:
+                    timestamps.popleft()
+                if not timestamps:
+                    del _request_times[address]
+            _last_rate_limit_cleanup = now
+
+        timestamps = _request_times[client]
+        while timestamps and now - timestamps[0] >= window:
+            timestamps.popleft()
+
+        if len(timestamps) >= limit:
+            retry_after = math.ceil(window - (now - timestamps[0]))
+            response = jsonify(error="Rate limit exceeded")
+            response.status_code = 429
+            response.headers["Retry-After"] = str(max(1, retry_after))
+            return response
+
+        timestamps.append(now)
 
 @app.route('/scraper.py')
 def scraper_endpoint():
